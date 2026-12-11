@@ -323,13 +323,13 @@ nav a.cta:hover { filter: brightness(1.1); }
   <div class="wrap">
     <div class="proof" aria-label="Following the build">
       <div><a href="https://www.youtube.com/@ConsolePCGaming" target="_blank" rel="noopener"><b>8,000+</b><span>subscribers on YouTube</span></a></div>
-      <div><a href="devlog/"><b>11 weeks</b><span>a new devlog every week, no gaps</span></a></div>
+      <div><a href="devlog/"><b>12 weeks</b><span>a new devlog every week, no gaps</span></a></div>
       <div><a href="https://discord.gg/xaHBZNnN3n" target="_blank" rel="noopener"><b>Discord</b><span>join the community, ask us anything</span></a></div>
       <div><a href="#back"><b class="ks-n">9 Mar 2027</b><span class="ks-l">Kickstarter launch</span></a></div>
     </div>
     <div class="tally" aria-label="Development so far">
-      <div><b>75</b><span>days of development (16 Sep to 29 Nov 2026)</span></div>
-      <div><b>443</b><span>builds committed to the project</span></div>
+      <div><b>87</b><span>days of development (16 Sep to 11 Dec 2026)</span></div>
+      <div><b>456</b><span>builds committed to the project</span></div>
       <div><b>21</b><span>creature species, from Compsognathus to the dire wolf</span></div>
       <div><b>5 + 3</b><span>power-ups and creature morphs</span></div>
       <div><b>2 / 13</b><span>eras under way: the Dinosaur Era and the Ice Age</span></div>
@@ -746,9 +746,11 @@ nav a.cta:hover { filter: brightness(1.1); }
                 <li>Seven zones: jungle trail, meadow, swamp, canyon, ash fields, lava plains and the volcano</li>
                 <li>15 dinosaur species, each with its own animations and sound set</li>
                 <li>Raptor packs that hunt together, flyers that bank, land and feed</li>
+                <li>Raptors and Compies that really bite, with blood where the teeth close, pain sounds and armour that sparks</li>
+                <li>Weapons and amber in new places every run, with a glint so you can spot them, and a dodge roll</li>
                 <li>A living ecosystem: dinosaurs get hungry, thirsty and tired, predators hunt, and herds graze and drink</li>
                 <li>A wilder jungle, with plants that sway in the wind and part as you push through, and footsteps that change with the ground</li>
-                <li>A 36-metre waterfall in the jungle gorge, with a plunge pool and rapids down to the river</li>
+                <li>A 36-metre waterfall in the jungle gorge, with churning white water, mist, a plunge pool and rapids down to the river</li>
                 <li>Two bosses: Rex Prime and a Pachycephalosaurus, in a volcanic arena that erupts as you fight</li>
                 <li>Hazards: lava, tar, sinking mud, geysers, rockfalls, snaring vines and ambush predators</li>
                 <li>Five powers, three animal morphs and the Temporal Log bestiary</li>
@@ -756,13 +758,15 @@ nav a.cta:hover { filter: brightness(1.1); }
               </ul></div>
               <div><h4>Now</h4><ul class="todo">
                 <li>Polishing: performance, balance and the last visual fixes</li>
-                <li>Finishing the waterfall: churning white water and rising mist where it lands, and wet rock</li>
+                <li>Tidying the engine under the hood so the game stays fast as it grows</li>
               </ul></div>
             </div>
             <h4 class="era-sub">Screenshots</h4>
             <div class="gallery">
-              <button class="wide" data-cap="The new waterfall in the jungle gorge (work in progress)"><img decoding="async" src="img/g_waterfall.webp" alt="Several white streams of water pouring down a dark rock wall in the jungle gorge, with sunbeams through the trees" loading="lazy"></button>
-              <button class="wide" data-cap="The waterfall from the gorge floor (work in progress)"><img decoding="async" src="img/g_waterfall_side.webp" alt="The waterfall's streams falling past mossy rock, framed by ferns" loading="lazy"></button>
+              <button class="wide" data-cap="A Compsognathus steps out of the ferns to bite"><img decoding="async" src="img/g_compy.webp" alt="The hero on a sunlit jungle path, with a small Compsognathus darting in beside a rock" loading="lazy"></button>
+              <button class="wide" data-cap="The Compy's new jaw, teeth and amber eyes"><img decoding="async" src="img/g_compy_jaw.webp" alt="Close-up of a Compsognathus head with its mouth and amber eye, ferns behind" loading="lazy"></button>
+              <button class="wide" data-cap="The waterfall in the jungle gorge"><img decoding="async" src="img/g_waterfall.webp" alt="Several white streams of water pouring down a dark rock wall in the jungle gorge, with sunbeams through the trees" loading="lazy"></button>
+              <button class="wide" data-cap="The waterfall from the gorge floor"><img decoding="async" src="img/g_waterfall_side.webp" alt="The waterfall's streams falling past mossy rock, framed by ferns" loading="lazy"></button>
               <button class="wide" data-cap="The jungle edge, with the volcano on the skyline"><img decoding="async" src="img/g_jungle_volcano.webp" alt="The hero at the jungle edge looking toward a smoking volcano" loading="lazy"></button>
               <button class="wide" data-cap="The Raptor pack on the jungle trail"><img decoding="async" src="img/g_raptor_pack.webp" alt="Two raptors on a sunlit jungle trail, one looking straight at the camera" loading="lazy"></button>
               <button data-cap="A herd at the water: Triceratops, Stegosaurus and a Brontosaurus"><img decoding="async" src="img/g_herd_drink.webp" alt="Triceratops, Stegosaurus and a long-necked Brontosaurus in a meadow" loading="lazy"></button>
@@ -789,6 +793,43 @@ nav a.cta:hover { filter: brightness(1.1); }
             </div>
             <h4 class="era-sub">Development log</h4>
             <div class="log">
+              <article class="entry">
+                <time datetime="2026-12-11">9 to 11 Dec</time>
+                <div>
+                  <h3>Sharper Compy bites</h3>
+                  <ul>
+                    <li>The Compy's bite sound now plays the moment its jaws snap shut</li>
+                    <li>More creatures can call and roar at once, so a swarm sounds like a swarm</li>
+                    <li>A Compy that misses no longer costs you armour, and a bite your armour soaks up throws off bronze sparks</li>
+                  </ul>
+                </div>
+              </article>
+              <article class="entry">
+                <time datetime="2026-12-04">30 Nov to 4 Dec</time>
+                <div>
+                  <h3>The smallest dinosaur gets a real bite</h3>
+                  <ul>
+                    <li>The Compsognathus has a real jaw, teeth, a mouth and amber eyes; its bites land only when the jaws close, with blood where the teeth meet</li>
+                    <li>Compies step out of the ferns to bite, and the plants bend aside around them</li>
+                    <li>69 weapon spots with 38 to 44 weapons placed each run, and a short glint on weapons and amber so you can spot them</li>
+                    <li>Morph amber lands in random places every run, with one always near the start</li>
+                    <li>One volcano on the skyline: the painted backdrop is gone, ash on the crater, and hills behind the canyon walls</li>
+                    <li>Under the hood, the Blueprint that runs every creature was split into five smaller parts, from 99 MB down to 45 MB</li>
+                  </ul>
+                </div>
+              </article>
+              <article class="entry">
+                <time datetime="2026-11-29">24 to 29 Nov</time>
+                <div>
+                  <h3>Raptors bite, and you can roll</h3>
+                  <ul>
+                    <li>A dodge roll and a back hop to get out of trouble</li>
+                    <li>Raptor bites you can feel: the hero flinches, cries out and bleeds where the teeth land</li>
+                    <li>Creatures turn up in different places each time you play</li>
+                    <li>Morph tiers and Ancient Amber, a river current that pulls you along, and a solid floor through the canyon</li>
+                  </ul>
+                </div>
+              </article>
               <article class="entry">
                 <time datetime="2026-11-23">22 to 23 Nov</time>
                 <div>
@@ -1003,11 +1044,11 @@ nav a.cta:hover { filter: brightness(1.1); }
 
   <section id="devlog" class="band">
     <div class="wrap trailer small">
-      <a href="devlog/"><img decoding="async" src="devlog/img/ep11_s05_0.jpg" alt="A Raptor squares up to the hero in the Chronoshift jungle" width="1200" height="675" loading="lazy" style="width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border:1px solid var(--seam)"></a>
+      <a href="devlog/"><img decoding="async" src="devlog/img/ep12_s02_0.jpg" alt="Close-up of a Compsognathus with its new jaw in the Chronoshift jungle" width="1200" height="675" loading="lazy" style="width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border:1px solid var(--seam)"></a>
       <div class="side">
         <span class="label">Devlog<span class="new">NEW</span></span>
         <h2>Read every week of the build</h2>
-        <p class="lede">Eleven episodes, from an empty project on 16 September to a clear jungle river, a dodge roll and Raptors that bite. Each one is here as text and screenshots, with a timeline of all 443 changes.</p>
+        <p class="lede">Twelve episodes, from an empty project on 16 September to Compies that really bite, weapons in new places every run and one clear volcano. Each one is here as text and screenshots, with a timeline of all 452 changes.</p>
         <div class="chips"><a class="btn" href="devlog/">Open the devlog</a><a class="btn ghost" href="devlog/#timeline">See the timeline</a></div>
       </div>
     </div>
